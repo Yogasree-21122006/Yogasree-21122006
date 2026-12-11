@@ -1,3 +1,3 @@
 ### Hi there 👋
 
-![Flying Git](https://flying-git.com)
+<img src="https://flying-git.com" />
